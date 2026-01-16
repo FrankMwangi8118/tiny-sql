@@ -2,6 +2,31 @@
 
 A tiny database that supports Btree Index, Planner and Parser.
 
+## How to Run
+
+### Start the Server (REST API)
+
+Run the server to expose the REST API for external clients (like the crud-microservice).
+
+```shell
+mvn exec:java -Dexec.mainClass="com.arjunsk.tiny_db.TinyDbServer"
+```
+
+By default, it runs on port 7000. You can specify a custom port:
+
+```shell
+# Syntax: java -jar tiny-db.jar [port] [db-directory]
+mvn exec:java -Dexec.mainClass="com.arjunsk.tiny_db.TinyDbServer" -Dexec.args="8080 my_custom_db"
+```
+
+### Start the CLI Client
+
+Run the terminal interface to execute SQL commands directly.
+
+```shell
+mvn exec:java -Dexec.mainClass="com.arjunsk.tiny_db.TinyDB"
+```
+
 ## Sample Queries
 
 - Without Index
